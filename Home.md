@@ -7,7 +7,7 @@
     vim .bashrc
     # 指定虚拟环境存储路径：
     export WORKON_HOME=$HOME/.virtualenvs
-    export PROJECT_HOME=$HOME/env____
+    export PROJECT_HOME=$HOME/env
     # which python3 查询 pyton3 路径，填写在下方：
     VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python3
     source /usr/local/bin/virtualenvwrapper.sh
